@@ -40,3 +40,9 @@ Measured via `benchmarks/bench_figline.py` on Windows 11 x86_64, CPython 3.12.13
 - Linear Cartesian 2D axes only; no logarithmic scales, twin axes, date tick formatters, polar projections, or 3D plots.
 - Static `PNG`, `SVG`, and `PDF` exports only with three built-in colormaps (`viridis`, `plasma`, `gray`); no interactive GUI backend or TeX math parsing.
 - Zero-copy ingestion applies to C-contiguous 1D and 2D NumPy `float64`, `float32`, and `int64` arrays via `PyBuffer`; strided views and Python sequences are copied into Rust buffers.
+
+## Related
+
+- [pdfline](https://github.com/DakshBhalala/pdfline) - Programmatic PDF builder backed by `parley` and `krilla`
+- [sshline](https://github.com/DakshBhalala/sshline) - Synchronous and `asyncio` SSHv2 and SFTP client backed by `russh`
+- [queueline](https://github.com/DakshBhalala/queueline) - Background task queue backed by `tokio`, WAL SQLite, and Redis
