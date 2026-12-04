@@ -1,0 +1,33 @@
+[build-system]
+requires = ["maturin==1.16.0"]
+build-backend = "maturin"
+
+[project]
+name = "figline"
+version = "0.1.0"
+description = "2D scientific plotting library for Python backed by tiny-skia, parley, and krilla."
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+license-files = ["LICENSE-MIT", "LICENSE-APACHE"]
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+
+[project.urls]
+Homepage = "https://github.com/DakshBhalala/figline"
+Repository = "https://github.com/DakshBhalala/figline"
+Issues = "https://github.com/DakshBhalala/figline/issues"
+
+[tool.maturin]
+python-source = "python"
+module-name = "figline._figline"
